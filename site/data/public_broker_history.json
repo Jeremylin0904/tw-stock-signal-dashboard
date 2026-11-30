@@ -315,6 +315,21 @@
       "cr15_latest": 0.77,
       "cr15_avg": 0.63,
       "branches_count": 141
+    },
+    {
+      "observed_at": "2026-12-01 03:41",
+      "source_date": "2026-11-30",
+      "stock_id": "7853",
+      "window_days": null,
+      "net": null,
+      "rank": null,
+      "share_pct": null,
+      "long_window_days": null,
+      "long_net": null,
+      "long_rank": null,
+      "cr15_latest": 0.83,
+      "cr15_avg": 0.68,
+      "branches_count": 150
     }
   ]
 }
