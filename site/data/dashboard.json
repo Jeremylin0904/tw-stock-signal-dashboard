@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02 11:26",
+  "generated_at": "2026-12-02 21:03",
   "mode": "自動更新（分點手動備援）",
   "companies": [
     {
@@ -7,8 +7,8 @@
       "name": "政美應用",
       "role": "3D Metrology / RDL / Bump / CoWoS 量測",
       "market": {
-        "price": 319.0,
-        "change_pct": -0.156,
+        "price": 313.5,
+        "change_pct": -1.878,
         "as_of": "2026-12-02",
         "history": [
           {
@@ -495,9 +495,9 @@
             "date": "2026-12-02",
             "open": 319.5,
             "high": 333.5,
-            "low": 316.0,
-            "close": 319.0,
-            "volume": 151187
+            "low": 309.0,
+            "close": 313.5,
+            "volume": 216212
           }
         ]
       },
@@ -612,7 +612,7 @@
         "label": "合理區間",
         "tone": "blue",
         "base_fair": 298.4,
-        "base_upside_pct": -6.5,
+        "base_upside_pct": -4.8,
         "scenarios": {
           "bear": {
             "fair_value": 132.6,
@@ -650,8 +650,8 @@
       "name": "由田",
       "role": "AOI / 先進封裝缺陷檢測",
       "market": {
-        "price": 146.5,
-        "change_pct": -3.934,
+        "price": 146.0,
+        "change_pct": -4.262,
         "as_of": "2026-12-02",
         "history": [
           {
@@ -1146,9 +1146,9 @@
             "date": "2026-12-02",
             "open": 158.0,
             "high": 158.0,
-            "low": 146.0,
-            "close": 146.5,
-            "volume": 1278532
+            "low": 143.5,
+            "close": 146.0,
+            "volume": 1676232
           }
         ]
       },
@@ -1258,7 +1258,7 @@
         "label": "偏便宜",
         "tone": "good",
         "base_fair": 210.0,
-        "base_upside_pct": 43.3,
+        "base_upside_pct": 43.8,
         "scenarios": {
           "bear": {
             "fair_value": 125.0,
@@ -1296,8 +1296,8 @@
       "name": "南亞",
       "role": "AI電子材料 / CCL / 銅箔 / 玻纖布 / 環氧樹脂",
       "market": {
-        "price": 261.0,
-        "change_pct": -2.247,
+        "price": 254.0,
+        "change_pct": -4.869,
         "as_of": "2026-12-02",
         "history": [
           {
@@ -1792,9 +1792,9 @@
             "date": "2026-12-02",
             "open": 277.0,
             "high": 279.5,
-            "low": 258.0,
-            "close": 261.0,
-            "volume": 54982644
+            "low": 249.5,
+            "close": 254.0,
+            "volume": 83783518
           }
         ]
       },
@@ -1904,7 +1904,7 @@
         "label": "合理區間",
         "tone": "blue",
         "base_fair": 238.0,
-        "base_upside_pct": -8.8,
+        "base_upside_pct": -6.3,
         "scenarios": {
           "bear": {
             "fair_value": 156.0,
@@ -2000,7 +2000,7 @@
       ],
       "summary_history": [
         {
-          "observed_at": "2026-12-02 11:26",
+          "observed_at": "2026-12-02 21:03",
           "source_date": null,
           "stock_id": "7853",
           "window_days": null,
@@ -2419,11 +2419,31 @@
     {
       "company": "南亞",
       "company_id": "1303",
-      "title": "最牛一輪／南亞報喜 群益65拉砲 - UDN",
+      "title": "【即時新聞】南亞(1303)爆量且走勢疲軟！大盤賣壓沉重引發市場關注 - CMoney投資網誌",
       "date": "2026-12-02",
-      "published_at": "2026-12-02 02:20",
-      "source": "UDN",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE52R0s5Ym5DTlhseVIyUEt3ZlNmeTBLYVp5bGJ3LXVsWmh4TGFGdXJHaWg5M3dPUnZWU3ZzSTduMTNkS1h4T3B3RFdxMEZ0ZHlR0gFWQVVfeXFMTl9QOFVvdmdmWjR5Mi1PcXlIaXA2Y3FvcVFVWGd3VmJzaV95RENVNl9wOEJqN3pQZjNJa0hkbUFka25jMTJfcWdfNEJUREp6VzVuMkcycFE?oc=5",
+      "published_at": "2026-12-02 15:54",
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTzVXc2hqRm01Uy1kZWNCcDNLR0hfTDYyZk5TOFI1MGNfbFpISVRZZURraHc4YkxNeC1fNWZHdGtGSnVRNmI4YjgtRzJmMGkzVDAtdEJvTlFrQ2VUdEowS21yTE84cWtUU0hJenhQNDZJQzJNQW9JajUydzFzQlcyMjJhN3lYWDZjSXJlRnFLVXE?oc=5",
+      "confidence": "secondary"
+    },
+    {
+      "company": "南亞",
+      "company_id": "1303",
+      "title": "個股：南亞(1303)受邀參加富邦證券12/3舉辦之法人說明會 - 富聯網",
+      "date": "2026-12-02",
+      "published_at": "2026-12-02 15:53",
+      "source": "富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOUdHX2ZRY2NQZ2dvcFp2QnRmSjVPOWNTWDhvMEhkQWxHci1Pb01LMVcyQTJtdG9lOE4ycjdJVlFHQUNfMXpPUXFwOFVpZF9MdTZISWNoRFJrbkxKSUZiTEhudE9LMUFiZGs4SERscTRobTIyUHZlQ1pyV254aVBYRVVTMk5CRXJv?oc=5",
+      "confidence": "secondary"
+    },
+    {
+      "company": "南亞",
+      "company_id": "1303",
+      "title": "1303 南亞 - 【即時新聞】南亞(1303)爆量且走勢疲軟！大盤賣壓沉重引發市場關注- 股市爆料同學會 - CMoney",
+      "date": "2026-12-02",
+      "published_at": "2026-12-02 15:54",
+      "source": "CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1UQVpXN1lVcTJvWUk3SWRLbVZNcUUxR1Y5aV9DckExaHU0U0h4aDVMMWtjNEpNQmtnNXlMUGdTZE9QcFpsZDAyellTaENpamRBMmt1N0VlQ04?oc=5",
       "confidence": "secondary"
     },
     {
@@ -2444,26 +2464,6 @@
       "published_at": "2026-11-30 16:00",
       "source": "永豐金證券",
       "url": "https://news.google.com/rss/articles/CBMi3wRBVV95cUxQRVBwZzdEVHlCd0FySnFISUxTalVHMUpRSlNVdFo3cXExdGFzdDVQbVhsaWZMcUQwRmN0WFZkdzFrQWxwa05rZ2RBTzZtaFlxc2x0OTRCSElNOG1MY0FNcG94SC1QWTl6MmtCWDhWSWFGZ0hyUmt1a29CZHFMVW5QS19OWkMzdElMMC0tRXpqeG9ER2daTDY0TVltYTVyWmRxUzZLRWJWNDdPTjRKekNORElCSk9GUWZEZERpa21tNy1JRzhzUjY3cDE5SGF5QTQ1TDZDTGFlMmdKUWEwZUJGd2dGTko3anJaNFdIX1VfblJQcm44VmRzVnZVUzFRMmNUdGVaaUZpRVNOTWI1YXl1OVdNLUdTOWg2dks5UnFQc0prMElQQWJpZUNKbW1aRDYyUXU1UXhvZC1pbDN6VE8tcjRRSElsTmNhc05EMXVkcThtaXUzeWxqcEc4dVVuTmJFakRGQjkwSHl2OTlaN2Q3VzNVZzRpaTU2VmFOR1JmdFBzSk14SFZVTzhLb2tMOFVzU2o4d0VxbUxDczNHcVFrRFc5YlBYdm1DX0R2eEItaHhKNmI3QmRPNmJxeGhlVm0ySnNLX252WXlFVjhGa1Zmb1FPYlE3bVlzVW9LSXlqenBxR21NSENfWm05dzFtVlA0SWt2TFRkQzhZVEI1QjA2N1lmU1JHUW5hRXVWb0tNVWI1NTNILXRSVFlyY1QxSzBsU1p3V0I1R005NDdhcHY5b3ZKeWtWRHVQbU9aX1NwRjRvRFk1UlBxWTV2UjlSdkk1TG41NGp4anBEbEJOdEJR?oc=5",
-      "confidence": "secondary"
-    },
-    {
-      "company": "南亞",
-      "company_id": "1303",
-      "title": "南亞（1303）240支撐守得住？－熱門話題｜股市爆料同學會 - CMoney",
-      "date": "2026-11-29",
-      "published_at": "2026-11-29 12:39",
-      "source": "CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBmUmNJcGRQLVFyRXBqOFprOE81bjVGWHFMN0RsTDR5ZU9aOXlrcjNuMVFXNFI4eUdacHhmRUFwNUlTeGNHT0k4WjU3c0pZZFM0dHE4VHVwMGVlRl9CQTFNMUZGV3M2TGJuS1E?oc=5",
-      "confidence": "secondary"
-    },
-    {
-      "company": "南亞",
-      "company_id": "1303",
-      "title": "【即時新聞】南亞(1303)單季EPS衝4.9元，這「3檔塑膠概念股」賣壓出籠！ - CMoney投資網誌",
-      "date": "2026-11-27",
-      "published_at": "2026-11-27 11:13",
-      "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMXliOXJ0d1FCQ21LWXJSMHJIcWs1eXNURm0ybmw0LVdhZ1VNZ2FPc3paZ29HRU9vMlBidXQtckJDNjhDZnJSbTVlR1FOVG1OeklYXy1TV2lTTXRkSDd6eXlocjZINEZVOXJ4dGFvejBnb213Vk8wZE11UV9QSnd6Wll3UEpLdDlGREpLTEh0LTU?oc=5",
       "confidence": "secondary"
     },
     {
@@ -2557,5 +2557,5 @@
       "confidence": "secondary"
     }
   ],
-  "news_updated_at": "2026-12-02 11:26"
+  "news_updated_at": "2026-12-02 21:03"
 }
