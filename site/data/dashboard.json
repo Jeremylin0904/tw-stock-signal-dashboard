@@ -2409,6 +2409,16 @@
     {
       "company": "南亞",
       "company_id": "1303",
+      "title": "南亞元大66購01 蓄勢衝 - 經濟日報",
+      "date": "2026-12-05",
+      "published_at": "2026-12-05 22:46",
+      "source": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qNGxkZjBuR0hLWnZWWGoxTTNxOEZ0N3BlNzkweFA5YXJmOTdiYm90VjItYTVIVjNiamh1VmFQQWllRlNKYTNLYk43Tldzckl2b2tKOExRTUNXUdIBX0FVX3lxTFBRV3UtTlJPT0djTTBDcTFGaEgtR1FKcFU2eHJESVJmTUhXQldzeWxKMTdWTWRVb0hpeDJqTW92LTY1azJjQnRNV0RoUVdIdWFBWVc4eUlUYlE2c0IyX1VJ?oc=5",
+      "confidence": "secondary"
+    },
+    {
+      "company": "南亞",
+      "company_id": "1303",
       "title": "【即時新聞】南亞遭台股重挫1,079點波及，盤中成交量大且股價疲軟！ - CMoney投資網誌",
       "date": "2026-12-04",
       "published_at": "2026-12-04 23:54",
@@ -2487,16 +2497,6 @@
       "confidence": "secondary"
     },
     {
-      "company": "南亞",
-      "company_id": "1303",
-      "title": "【即時新聞】台股大漲791點熱錢湧入！南亞強勢走高，成交金額放大成焦點 - CMoney投資網誌",
-      "date": "2026-12-03",
-      "published_at": "2026-12-03 15:54",
-      "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSGNLZXFxbm1ySFdwTDJxODY5U0pybmZEX3lXVms0YjFJZEswRXlnUmF5SnpHaE1NT2FtTUJCaGNNSjlRZWdBeTFCX0VCRUhrYnRBVV9QQzA2VG90b1ZnUThDTm4wSm5WcTRBckozNU11YWRZRS1ucTd5UHdGSXY3Zk94a3BZeExmelpkbFQ3S0c?oc=5",
-      "confidence": "secondary"
-    },
-    {
       "company": "由田",
       "company_id": "3455",
       "title": "【11:30 即時新聞】由田(3455)亮燈漲停，半導體設備族群反彈續燒 - CMoney投資網誌",
@@ -2504,6 +2504,16 @@
       "published_at": "2026-12-03 11:30",
       "source": "CMoney投資網誌",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWXc0eEZMOXNzWlZVNzVpUm1vSTJ5UmhzZ0I0VFlsdkNrV29NaUhUYi1JS0RxR0NoZWZtcjZfb3ltN3Q4TkpJYWRNTHBqVVVfZEotSDY4bUk3VVJNaEtLSVRpc3JKSERBMHItU2N3OG1sWWxFZTNfemFrYW1Bd29tTlAyY21vMG5zdHVoUnNB?oc=5",
+      "confidence": "secondary"
+    },
+    {
+      "company": "政美應用",
+      "company_id": "7853",
+      "title": "7853 政美應用- 政美在業界的立足之地及價值- 股市爆料同學會 - CMoney",
+      "date": "2026-12-03",
+      "published_at": "2026-12-03 11:12",
+      "source": "CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lNmNqX2pwTldyUk80WGt6VWFSN1BwbVBJVmxqcmVBLUtKVXJCNVNNQVdqVTF6el9xRVhGa0FuZjFhOE5Vc09WNHhvbUxfcTZycXJNdzhyNTE?oc=5",
       "confidence": "secondary"
     },
     {
@@ -2544,16 +2554,6 @@
       "published_at": "2026-11-24 11:22",
       "source": "CMoney",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0tendrSElNVWtMU1pQcktpMjBYUnp2b29oemtWVXhkSUlRTGdVeHdKd0hHTHk1NUlrNm5WTk9tbmlVempzellmTmRyVDNjNk9pZEVSby03Wng?oc=5",
-      "confidence": "secondary"
-    },
-    {
-      "company": "政美應用",
-      "company_id": "7853",
-      "title": "7853 政美應用- 政美準備要送件了+山太士加油吧- 股市爆料同學會 - CMoney",
-      "date": "2026-11-17",
-      "published_at": "2026-11-17 16:00",
-      "source": "CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1UT05zV3RUOWpkTEI0VDFHUExlLVJucjdsVmFkVl83SGVlOVZOUzdBeWJxNE1VVTMtd0pESzlmU1BqY3h3R0V3YnFqcGlNRHU0QldnVWZCalg?oc=5",
       "confidence": "secondary"
     },
     {
@@ -2707,5 +2707,5 @@
       "confidence": "secondary"
     }
   ],
-  "news_updated_at": "2026-12-05 15:50"
+  "news_updated_at": "2026-12-06 01:14"
 }
