@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05 06:26",
+  "generated_at": "2026-12-08 04:08",
   "mode": "自動更新（分點手動備援）",
   "companies": [
     {
@@ -7,18 +7,10 @@
       "name": "政美應用",
       "role": "3D Metrology / RDL / Bump / CoWoS 量測",
       "market": {
-        "price": 317.5,
-        "change_pct": -2.458,
-        "as_of": "2026-12-04",
+        "price": 302.0,
+        "change_pct": -4.882,
+        "as_of": "2026-12-07",
         "history": [
-          {
-            "date": "2026-09-04",
-            "open": 311.0,
-            "high": 317.0,
-            "low": 303.0,
-            "close": 309.5,
-            "volume": 312857
-          },
           {
             "date": "2026-09-07",
             "open": 309.5,
@@ -498,15 +490,23 @@
             "low": 313.5,
             "close": 317.5,
             "volume": 97015
+          },
+          {
+            "date": "2026-12-07",
+            "open": 309.5,
+            "high": 310.5,
+            "low": 291.5,
+            "close": 302.0,
+            "volume": 209589
           }
         ]
       },
       "revenue": {
-        "period": "2026-08",
-        "value_twd": 30300000,
-        "yoy": 10.87,
-        "mom": -68.1,
-        "source": "公開月營收"
+        "period": "2026-10",
+        "value_twd": 52154000.0,
+        "yoy": 5168.08,
+        "mom": -65.96,
+        "source": "FinMind / company filings"
       },
       "fundamental": {
         "label": "尚待驗證",
@@ -612,7 +612,7 @@
         "label": "合理區間",
         "tone": "blue",
         "base_fair": 298.4,
-        "base_upside_pct": -6.0,
+        "base_upside_pct": -1.2,
         "scenarios": {
           "bear": {
             "fair_value": 132.6,
@@ -654,14 +654,6 @@
         "change_pct": -4.984,
         "as_of": "2026-12-04",
         "history": [
-          {
-            "date": "2026-09-04",
-            "open": 248.0,
-            "high": 249.0,
-            "low": 231.5,
-            "close": 236.5,
-            "volume": 1858198
-          },
           {
             "date": "2026-09-07",
             "open": 242.5,
@@ -1153,11 +1145,11 @@
         ]
       },
       "revenue": {
-        "period": "2026-08",
-        "value_twd": 206000000,
-        "yoy": 22.4,
-        "mom": null,
-        "source": "公開月營收"
+        "period": "2026-10",
+        "value_twd": 151483000.0,
+        "yoy": -17.96,
+        "mom": -28.5,
+        "source": "FinMind / company filings"
       },
       "fundamental": {
         "label": "轉型驗證中",
@@ -1300,14 +1292,6 @@
         "change_pct": -4.189,
         "as_of": "2026-12-04",
         "history": [
-          {
-            "date": "2026-09-04",
-            "open": 226.5,
-            "high": 229.0,
-            "low": 218.0,
-            "close": 225.5,
-            "volume": 66741645
-          },
           {
             "date": "2026-09-07",
             "open": 232.0,
@@ -1799,11 +1783,11 @@
         ]
       },
       "revenue": {
-        "period": "2026-08",
-        "value_twd": 30600000000,
-        "yoy": 46.7,
-        "mom": null,
-        "source": "公開月營收"
+        "period": "2026-10",
+        "value_twd": 34942477000.0,
+        "yoy": 64.6,
+        "mom": 1.51,
+        "source": "FinMind / company filings"
       },
       "fundamental": {
         "label": "基本面已兌現",
@@ -1924,16 +1908,16 @@
       "chips": {
         "source": "Signova 公開分點摘要",
         "source_url": "https://signova.tw/stock/1303",
-        "as_of": "2026-12-04",
+        "as_of": "2026-12-07",
         "window_days": null,
         "range_label": null,
         "top_buyers": [],
         "top_sellers": [],
         "long_window_days": null,
         "long_buyers": [],
-        "cr15_latest": 0.19,
-        "cr15_avg": 0.16,
-        "branches_count": 811,
+        "cr15_latest": 0.32,
+        "cr15_avg": 0.19,
+        "branches_count": 813,
         "note": "Top 3 排名來自公開頁摘要，不是完整券商帳本；同一分點不等於同一投資人。"
       }
     }
@@ -2000,7 +1984,7 @@
       ],
       "summary_history": [
         {
-          "observed_at": "2026-12-05 06:26",
+          "observed_at": "2026-12-08 04:08",
           "source_date": null,
           "stock_id": "7853",
           "window_days": null,
@@ -2371,8 +2355,8 @@
         "estimated_value_m": null,
         "pattern": "未進 Top 3",
         "rank": null,
-        "cr15_latest": 0.19,
-        "source_date": "2026-12-04"
+        "cr15_latest": 0.32,
+        "source_date": "2026-12-07"
       },
       {
         "id": "4573",
@@ -2385,8 +2369,8 @@
         "estimated_value_m": null,
         "pattern": "未進 Top 3",
         "rank": null,
-        "cr15_latest": 0.53,
-        "source_date": "2026-12-04"
+        "cr15_latest": 0.42,
+        "source_date": "2026-12-07"
       },
       {
         "id": "7686",
@@ -2409,11 +2393,21 @@
     {
       "company": "南亞",
       "company_id": "1303",
-      "title": "輝達風暴一炸就跌停！「這檔」爆量4.7萬張卻有人瘋搶 背後籌碼變化藏警訊 - FTNN新聞",
+      "title": "1303 南亞 - 證交所赴星引資反應熱- 股市爆料同學會 - CMoney",
+      "date": "2026-12-08",
+      "published_at": "2026-12-08 01:44",
+      "source": "CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1NemplOUJYQmlWQ2E1aFk0Q09OcXh6ck1aMWM2TzdDb3N0VEtYV0J2c0MwMmswMGUtRmZRbXFvNmtYWUNoWnBRY3Z2YlYtV0ZDMTRvMVpic20?oc=5",
+      "confidence": "secondary"
+    },
+    {
+      "company": "南亞",
+      "company_id": "1303",
+      "title": "南亞搶食電力商機 攜韓國LS Electric簽高壓配電盤合作協議 - Yahoo股市",
       "date": "2026-12-07",
-      "published_at": "2026-12-07 13:25",
-      "source": "FTNN新聞",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE52M253ejMtX01pTndLVUNkMXRyazM5SFBxOXYzdG1VSDRpQjlOaXV5MnJJRlZJME5DemV0amtIbVlFc2llVk10ckd2Zw?oc=5",
+      "published_at": "2026-12-07 11:46",
+      "source": "Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQRmxiUHlmZGdlX21SaWs4VnVIT182TnhEMzZHRnJpSENrSmxfOF9waXRoTDk5Y1Rwa216Z01sdFp3QmRXeFU5MVhHMUo1YWQ2OWh6bzZQUjJDbU5qNzAwUjE4SDZRTWJrM280cjhsbTZoVzV4R3NlYTk3anN2TWJjN3c1TU42bEdHS3lDcFN5ak9LWkVRMGNEWUpGN2ZHSFNwS05TcEVZd3RHM0dmSFRqNTl3ZW5ybWFUdHpuVnA4WWRiVnlrNFNPV2MwTjFfQ1FqQldULURMZWhaUkhuTnpnUy11eGFLc1huX1JodWhYa3UzM1hndFhRVDk1dXlseDhMYlU5dXUtZ1NoR0d3RzR1cEFoS1dpWFZGWnZMLVZlVlBEbG9qaDg1WjJ3cEY2Uy1ocDVlaEFOTEkybXk5TzlhT1VXcHhzMXc1eXVQWUFJdUpiYzlya0MxVHBFTGtrQlN1TnRONEVXYw?oc=5",
       "confidence": "secondary"
     },
     {
@@ -2429,61 +2423,21 @@
     {
       "company": "南亞",
       "company_id": "1303",
-      "title": "【即時新聞】台股暴跌逾2,000點，拖累南亞盤中同步下挫，市場關注後續年線支撐力道 - CMoney投資網誌",
-      "date": "2026-12-07",
-      "published_at": "2026-12-07 12:53",
-      "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdGFZaGFCMVlUNnM2X09Cd0l6YkxWSU93NTd0Xy1Nd2xtcWladTNWMW5iNTlEaW1oZnZnTG9VT1FpUG9uTDRKNmFVeVhDTUx0bTl5VWVrcXF6MS1rT1ZraWNzdTJSTVJ1N1RQSGFYQVlzY1NjZU41MklpSDVNb2RkblRkSU1TU2ZmU0lqZWhzR0c?oc=5",
-      "confidence": "secondary"
-    },
-    {
-      "company": "南亞",
-      "company_id": "1303",
-      "title": "拓展UL高壓配電盤電力工程商機 南亞攜手韓國LS Electric瞄準美國市場 - 自由財經",
-      "date": "2026-12-07",
-      "published_at": "2026-12-07 12:27",
-      "source": "自由財經",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMSVJUSkx1cHhoWm5VMmxITVQ0blg3TzN1cWRldllmRUc1Skl6ZEhlM0dna1hzUDNPUF9CZVFYXzhkamZpYnhCaUpZbEVweTZPLXJOQVIwbkRqWnFyMU5V0gFkQVVfeXFMUGhyZDJrNEtKY29RYzQ3U2JLMUVYdXYyNmR6LUM4TFJ3TVdHaFJZWEdrX0FkTnlXbmtSbFFaYXJIV1BCYTRSR3NmcmJGWFdpY09FajB2MjhzRzF6a1lVSEN1eGNBaA?oc=5",
-      "confidence": "secondary"
-    },
-    {
-      "company": "南亞",
-      "company_id": "1303",
-      "title": "焦點股》南亞：輝達風暴再起 跌停爆量低接買盤搶進 - 自由財經",
+      "title": "焦點股》南亞：輝達風暴再起 跌停爆量低接買盤搶進 - 自由時報",
       "date": "2026-12-07",
       "published_at": "2026-12-07 10:05",
-      "source": "自由財經",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82d3ZoVlR1VHZPdmFyVHNZdm1SY0VDTkZJVmlMajAtWFhGeUc5NThNMkpVWEwzRTAwYlRIMUp3LU1xczBlY0kwUkF2dGc1ankzY1ZZNHgyaGtQd1BaVTcw0gFkQVVfeXFMTmYxWnR2TU5TSFZ2X3JQRFgxU3puY29RVUdLcUVuakxpWUJJdURvM1Z2TkpaZUhJU21RYlhpeGhxX3I4MFMzeXJsR0Y1c3UtUVdiR1JwbTZySE9sUndRMkxIZHFkNA?oc=5",
+      "source": "自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBfYnRhckZXSHFVanV5MW1NbmdOZDhZUlZOSkQ0eFFvdC1TS0dFQnl6ZVMzMTJPdXNWZDV5SGRfLXFpa05GZGJCOHEwX1E1WTMzT1lOc1Zvbjg?oc=5",
       "confidence": "secondary"
     },
     {
       "company": "南亞",
       "company_id": "1303",
-      "title": "【即時新聞】南亞獲第一金投顧點名為年底作帳首選，基本面具支撐引關注！ - CMoney投資網誌",
+      "title": "討論牆 | 盤中速報 - 南亞(1303)股價拉至漲停，漲停價169.5元，成交53,558張 - LINE TODAY",
       "date": "2026-12-07",
-      "published_at": "2026-12-07 06:53",
-      "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcTd2U25TX041VHJLcEE4UkloX3pQNFUyZGN5cTRSWHRMeXc2OE9uQzQxbHg1VGVmWHhZWTd0MGh4dlpVVThENkVHaEZsUGdFaE9rS3dpampSNGNlY2Y3WHQycU05NEJralBFR3RidjY1ME1WNWlPYUVja2FZS1lyeXBjS1VodUpMVllSOG5vQjY?oc=5",
-      "confidence": "secondary"
-    },
-    {
-      "company": "南亞",
-      "company_id": "1303",
-      "title": "南亞再攜手韓國LS Electric簽MOU 拓展全球高端電力系統整合｜新聞快訊｜豐雲學堂 - 永豐金證券",
-      "date": "2026-12-06",
-      "published_at": "2026-12-06 21:09",
-      "source": "永豐金證券",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XOGRHUjlrbFBHRE5NdlRsY3d4aFlPek1HaUo4bU13UV9SQ2QtTVo2MWdLcjdPcFhYbk1EU2xwZGFXSTZoZVJpTlkwUm1Fck95TlNMdk5xZUdOWk5qcFdrX3U4TW41MklNbzRKR05ua1FJZnA1V2c?oc=5",
-      "confidence": "secondary"
-    },
-    {
-      "company": "南亞",
-      "company_id": "1303",
-      "title": "1303 南亞 - 南亞生產的產品， 間接從輝達拿到的營收10%以內， 被輝達遲... - 股市爆料同學會 - CMoney",
-      "date": "2026-12-06",
-      "published_at": "2026-12-06 05:00",
-      "source": "CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBwVEctYXdQQkJQNWxQNWZoS0tvekN4em1wLTNZc1NjdzR2M0EwY1NKZENzWmpuUENtVDFwNW5MeUtIeFMzYU5UUkp0QzZQdndJWElld2h1UGY?oc=5",
+      "published_at": "2026-12-07 05:49",
+      "source": "LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE13QzZSdjFKX2ZSUmt5NEYzaFRBa2RTN2hrTkszY1JzM3o2a0h3Z29CeXVoaEJhck5pY2preURDclljbHluRDJybVFTLV92U2ZZZnVudlQtd3E2M3c0bFZITjREU2E?oc=5",
       "confidence": "secondary"
     },
     {
@@ -2497,16 +2451,6 @@
       "confidence": "secondary"
     },
     {
-      "company": "由田",
-      "company_id": "3455",
-      "title": "【11:30 即時新聞】由田(3455)亮燈漲停，半導體設備族群反彈續燒 - CMoney投資網誌",
-      "date": "2026-12-03",
-      "published_at": "2026-12-03 11:30",
-      "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWXc0eEZMOXNzWlZVNzVpUm1vSTJ5UmhzZ0I0VFlsdkNrV29NaUhUYi1JS0RxR0NoZWZtcjZfb3ltN3Q4TkpJYWRNTHBqVVVfZEotSDY4bUk3VVJNaEtLSVRpc3JKSERBMHItU2N3OG1sWWxFZTNfemFrYW1Bd29tTlAyY21vMG5zdHVoUnNB?oc=5",
-      "confidence": "secondary"
-    },
-    {
       "company": "政美應用",
       "company_id": "7853",
       "title": "7853 政美應用- 政美在業界的立足之地及價值- 股市爆料同學會 - CMoney",
@@ -2517,73 +2461,13 @@
       "confidence": "secondary"
     },
     {
-      "company": "南亞",
-      "company_id": "1303",
-      "title": "【即時新聞】南亞(1303)爆量且走勢疲軟！大盤賣壓沉重引發市場關注 - CMoney",
-      "date": "2026-12-02",
-      "published_at": "2026-12-02 15:54",
-      "source": "CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBERjZ6MXpTTWlZSXZ0VUd4OWdIRVRtTFJKUlNsaTFpbmtORDRqN2ZVLU9tcE0yVlQ2SkVBT0ZqbF9ac19CQW1VOGlyOHpha1E4RmZDRXVxWmpjQlc5Wm1Xb0doYldDQ0k?oc=5",
-      "confidence": "secondary"
-    },
-    {
       "company": "由田",
       "company_id": "3455",
-      "title": "3455 由田 - 【12/02 產業即時新聞】機器視覺/AOI 族群強勢大漲8.06%，AI 視覺應用爆發推升指標股- 股市爆料同學會 - CMoney",
-      "date": "2026-12-02",
-      "published_at": "2026-12-02 09:30",
-      "source": "CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBZTkNwNk5SRlFiNExNVDdyTGcwNHcweE9wX3JTeFJpbTdHbVBBYjZ1QlVXbUd5Q0RnWWNzeXV2S3pzRmtWemRGSGFoSVRVZFI3SXA3ZlFaYng?oc=5",
-      "confidence": "secondary"
-    },
-    {
-      "company": "由田",
-      "company_id": "3455",
-      "title": "營收：由田(3455)10月營收1億5148萬元，月增率 -28.49%，年增率-17.96% - 富聯網",
-      "date": "2026-11-11",
-      "published_at": "2026-11-11 16:00",
-      "source": "富聯網",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRXRSeTRZd1huN1JuTy1NN1E5QTJLR3BDSEpvZ2hlcVMxS3ZQbGg3RGFjdi01T3Q3bWIzeHY2a1B6V1BlNUwyRVlvZjctTVhyRVl0YU83dm84NHlWb1FEeFRjNUU5MTB6V1F6N1o2VXZMN2ZoRFVDeDBHQWNFaUY2QW5wVlVVNlVn?oc=5",
-      "confidence": "secondary"
-    },
-    {
-      "company": "政美應用",
-      "company_id": "7853",
-      "title": "7853 政美應用- 正妹2-3年，應該會很忙。 - 股市爆料同學會 - CMoney",
-      "date": "2026-10-23",
-      "published_at": "2026-10-23 00:21",
-      "source": "CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBSM05sTk1lYi1jVkZjY3NOeVJEdWdGWjJyX29fOU8yMDNudFhIbE8xcDV0bkVZZ3M5OHNfS1ZfT1o1ZHFlWkZTbWNRa0hxeWx4V0tGRTVZTlg?oc=5",
-      "confidence": "secondary"
-    },
-    {
-      "company": "南亞",
-      "company_id": "1303",
-      "title": "南亞（1303）做什麼？從塑化股轉型電子材料，M8、M9、CCL 與獲利結構一次看｜股市話題｜豐雲學堂2026 年 12 月 - 永豐金證券",
-      "date": "2026-10-19",
-      "published_at": "2026-10-19 15:08",
-      "source": "永豐金證券",
-      "url": "https://news.google.com/rss/articles/CBMi2wNBVV95cUxORm1CZXpyYjhDd05oMEhEMmJ1anVadFJKUU9fbm50UElnbHpaa2NQNU5sUzBYREh2azlVSUVLRlh6TVhTSFVfOXpuTUN6UTctOUZsaDBMUXdBam1OSDQ1TkxpU01nXzBBdklrYm9GOVJDRU5rcVBva1RNeFZud0VBcXRDcUh3UUd3NWtEOGZIcnNOZmM3WksxRDZYRnVYSmcyN1l2TnFUaWFKejBITmpGZ05nUnpjRzZudWhLUFFfUXljUWtlaEh6TEJxSDZxRFNGR0xMX3p4TkNnTTJvSll4RjA1bDhIRy01N0FIaDJMbjUwNE00N3U2cHc3T3c1TWhoWnUxOFFzeFlRYVdObTRpamVkbVlWVE9iY0JocEMwd0xxQ2VfVDRsZTNKbFI5VmpVejJHVi1DdWxJTlNyaDdxM2ItMi00YWRvM0RFYl9XYnowWGRtSmY0VktUSjFubGFVQ3c5QjZRcDNZNFVKbWZuY0Vrdmo4SWRhYnZfN0ZBRzJwNDJHRkpnNjUzaW02R1E5RlBIQ2dLenAwT1BvampvY1cxWGNnS1JQd1BSenYtV3FncWhDT0V5czlxT1VhaEFJdll5M3ZHSFdqSU5VRGFoekhSdng0bkx4cTk0?oc=5",
-      "confidence": "secondary"
-    },
-    {
-      "company": "政美應用",
-      "company_id": "7853",
-      "title": "7853 政美應用- 就連台積電外媒覺得3年可以翻倍了，為什麼我們不能有一點耐心？ - 股市爆料同學會 - CMoney",
-      "date": "2026-10-12",
-      "published_at": "2026-10-12 21:28",
-      "source": "CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1oSXVZd0E4NW1jOTE2VXJJQjZUWER1dG9wcV90akFTMnFaZ19ROEhmUHpHUkZrZ09aT2dJSDdLNUwtZXRkY2dmcS1lcTNyRGwwZ2NBNS1QOWs?oc=5",
-      "confidence": "secondary"
-    },
-    {
-      "company": "由田",
-      "company_id": "3455",
-      "title": "【13:11 即時新聞】由田(3455)盤中走強，AI AOI設備題材成焦點 - CMoney投資網誌",
-      "date": "2026-10-01",
-      "published_at": "2026-10-01 15:00",
+      "title": "【11:30 即時新聞】由田(3455)亮燈漲停，半導體設備族群反彈續燒 - CMoney投資網誌",
+      "date": "2026-12-03",
+      "published_at": "2026-12-03 11:30",
       "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQVEtaHB1SWx2MUJWdnF4WnB6QkJ6cS1TN1BwUWxUWlNVZDF6WGdpOHBsb0hwdDNUT2dzOGFFcjRlZVJPREd5VlRRRnFXSjlIUVdXUXNJb1QtZTZDZmJvYnpETjhRbWtQYXFhOU5LRThjcnE4MXdSM1NxeFJaRmdlMTF6T2I4bUE1aE5ON0xn?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWXc0eEZMOXNzWlZVNzVpUm1vSTJ5UmhzZ0I0VFlsdkNrV29NaUhUYi1JS0RxR0NoZWZtcjZfb3ltN3Q4TkpJYWRNTHBqVVVfZEotSDY4bUk3VVJNaEtLSVRpc3JKSERBMHItU2N3OG1sWWxFZTNfemFrYW1Bd29tTlAyY21vMG5zdHVoUnNB?oc=5",
       "confidence": "secondary"
     },
     {
@@ -2619,41 +2503,11 @@
     {
       "company": "由田",
       "company_id": "3455",
-      "title": "【12:32 即時新聞】由田(3455)股價小幅走高，受惠營收回溫與AI PCB裝置題材＋短線跌深反彈但上方仍有籌碼壓力 - CMoney",
-      "date": "2026-09-10",
-      "published_at": "2026-09-10 15:00",
-      "source": "CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5EWEE4cUJpcjNrendiQ1hhT3ZRbEdzZ2w1cFdOZC1xRU1ZbU5ETDlEa1lKZU5sNW1GZzZsck1YX0padXoydDdmNkx5WTNIY01vaVQ5blIxT3c?oc=5",
-      "confidence": "secondary"
-    },
-    {
-      "company": "政美應用",
-      "company_id": "7853",
-      "title": "7853 政美應用- AI、HPC需求升溫日月光擴大測試產能版圖- 工商時報- 股市爆料同學會 - CMoney",
-      "date": "2026-08-29",
-      "published_at": "2026-08-29 15:00",
-      "source": "CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1zc1FMLS00WnhpaGxzb0wxWlhFam5XbFBDWXBkbUdjdjdlME05WThKSGZZVy1fWXNseVUyRFhGa2x4ZVpFZUpyQXhNWHlSa29CSTZNNFk5MVc?oc=5",
-      "confidence": "secondary"
-    },
-    {
-      "company": "由田",
-      "company_id": "3455",
       "title": "高階載板、半導體雙引擎由田下半年拚優上半年- 新聞 - MoneyDJ",
       "date": "2026-08-12",
       "published_at": "2026-08-12 15:00",
       "source": "MoneyDJ",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOREhEV3E2cFNSRVJ6eWdLMGdGaExzbHFrbmZxa0cxaEo2ZHl5VEJhZng2Q1lqbjhKblBRX0Vwa0V3V1pOOW5JWGNydkdSSFk5YVNHY0xYbzllVEx5a29GRjZuNU1DbHZFVDhGTzcxUnhrUWV6aEJ3UXdjc2NzV3JFYkU4bTV0ZkFVUy1maXVzLVctZw?oc=5",
-      "confidence": "secondary"
-    },
-    {
-      "company": "政美應用",
-      "company_id": "7853",
-      "title": "7853 政美應用- 有關正妹，不知道，我該不該提醒，，怕被我誤導的，不要進來看。 - 股市爆料同學會 - CMoney",
-      "date": "2026-07-06",
-      "published_at": "2026-07-06 15:00",
-      "source": "CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBkV19TREN1MWwtZjFtM2x3NEEwSDAxNmtfVGhobmNQOF9iSFQzN0JxWk9HMmFQbmlIc1lVY3NhMnJYU1ZXNTFKSENRcjI2RkEwMnE3cU1nQWo?oc=5",
       "confidence": "secondary"
     },
     {
@@ -2664,16 +2518,6 @@
       "published_at": "2026-06-22 15:00",
       "source": "CMoney",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1rQ0pJbVNxS1JXNlpsN2tFTE84NWRyQzFlVVpweEtXVklRcVBBalhXUW1mb2NMTnZLQll1eWc4Um5hSHZyb3RObGRCQmxRTmJLZkY2dWJyZFo?oc=5",
-      "confidence": "secondary"
-    },
-    {
-      "company": "政美應用",
-      "company_id": "7853",
-      "title": "7853 政美應用- 阿美，差不多可以開始佈局了- 股市爆料同學會 - CMoney",
-      "date": "2026-05-26",
-      "published_at": "2026-05-26 15:00",
-      "source": "CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBnYnhBWG9BRmNmZkI0cHNybVRhdndmVWoyZ0pZNUVFdnZ0YVlBUnBpaElNX0doNUFJakNBTTB6NzJ6N0NvanNoM0cwcnloNFdtUExmUHU3bjI?oc=5",
       "confidence": "secondary"
     },
     {
@@ -2695,17 +2539,7 @@
       "source": "CMoney投資網誌",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaUFlRmZxS18wQmVUOG8zdDlYZ2ZGRU0yQ0U2b2JfY2xRWmpUVTh4ME5iWkR6Ums3N2RjVlc1NksxdHl5MEZzWGE4NnZIbXJReFJDOFF2eDRURGJuWndxTjd3U3JfZVhyYWhYNElNbEYtZTQ5TXJUYkRSaTFMVjdsWHJ3QzBiTTc4elVsbDBSWVE?oc=5",
       "confidence": "secondary"
-    },
-    {
-      "company": "由田",
-      "company_id": "3455",
-      "title": "飆股幕後》檢測設備獲主力青睞 由田連5天拉出漲停 - 自由時報",
-      "date": "2026-04-11",
-      "published_at": "2026-04-11 05:32",
-      "source": "自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1VWVc5VTFBdHQtdFdYc09oMjFPVlNCdUZNT1d2c1pJd2JMVmhkX1BSN3FoR2l6XzRxVjdXbnh4UUxnSVNwcnNQR2NLNjBPMmw0VDdjbEdJRDg?oc=5",
-      "confidence": "secondary"
     }
   ],
-  "news_updated_at": "2026-12-07 16:17"
+  "news_updated_at": "2026-12-08 04:08"
 }
