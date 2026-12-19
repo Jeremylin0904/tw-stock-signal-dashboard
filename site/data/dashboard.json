@@ -2411,16 +2411,6 @@
       "confidence": "secondary"
     },
     {
-      "company": "政美應用",
-      "company_id": "7853",
-      "title": "7853 政美應用 - 用K線來看，現在只漲3元，是弱了 - 股市爆料同學會 - CMoney",
-      "date": "2026-12-17",
-      "published_at": "2026-12-17 11:58",
-      "source": "CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5sWnhhZDFPUWFzaERFbDVvX1p4NVNsdjZJTklCZEkxa096Q1pCVlZsanhaUUtHNHdFTmxad3N5Mjl2WWVBd256OXZHSTcwQWZmX2ZfaU5Zc0U?oc=5",
-      "confidence": "secondary"
-    },
-    {
       "company": "南亞",
       "company_id": "1303",
       "title": "【即時新聞】南亞(1303)爆量大漲逾7%，這「3檔塑膠概念股」買氣同步引爆！ - CMoney投資網誌",
@@ -2555,7 +2545,7 @@
       "company_id": "3455",
       "title": "由田短線跌深出現反彈- 日報 - 工商時報",
       "date": "2026-12-04",
-      "published_at": "2026-12-04 03:00",
+      "published_at": "2026-12-04 16:00",
       "source": "工商時報",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13cUNSRWNVM2lDTUhEcERQa3RadHVDbmlJODdvMDhIaVJndHllQlduZ3FqU1QyZ3dPMUlIVTNEY1RUbmN6SU1wVnltbmxXWk0xSDhpSktiNmU2UW9yb2dN?oc=5",
       "confidence": "secondary"
@@ -2618,6 +2608,16 @@
       "published_at": "2026-11-04 16:00",
       "source": "MoneyDJ",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZkREVHBzZ0NDNnFuMUxPRmFLaDFmQW1yOGJPUTl2dThCY1dxell5OG1sR3J0RjJUNmE0al9PWkdWcGQyRlBPVHgxbHVMM2hSS0t3ZURhOWpMVV8yR0lGSzR5ckZjcVF4Q1pXVnFZM3FjZGlyd1ZuemI4Y1JKUTM5bURTY0dCaDVTUlM1NXY0Y3h5Zw?oc=5",
+      "confidence": "secondary"
+    },
+    {
+      "company": "政美應用",
+      "company_id": "7853",
+      "title": "7853 政美應用- 9 月營收出爐，Q4 繼續驗證！ - 股市爆料同學會 - CMoney",
+      "date": "2026-10-12",
+      "published_at": "2026-10-12 15:00",
+      "source": "CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBtUFBxOVFnXy1xb1hEMmdPQlhxMnFhU2Q1NVF2dnVlMzZJUU9Ja1UycTRiOUN4UW9xdE9Td04yaFlQRG5rdWw2WTUxWVBoTmlLSmpnUUVFbTc?oc=5",
       "confidence": "secondary"
     },
     {
@@ -2691,5 +2691,5 @@
       "confidence": "secondary"
     }
   ],
-  "news_updated_at": "2026-12-19 18:51"
+  "news_updated_at": "2026-12-19 23:54"
 }
