@@ -2429,21 +2429,11 @@
     {
       "company": "南亞",
       "company_id": "1303",
-      "title": "【即時新聞】南亞隨台股重挫853點承壓！營收創高仍遭法人調節，最新股價與財報解析 - CMoney投資網誌",
+      "title": "【即時新聞】Continental Resources(CLR)砸64億美元重返委內瑞拉，開發300億桶重油區塊 - CMoney投資網誌",
       "date": "2026-12-22",
       "published_at": "2026-12-22 17:29",
       "source": "CMoney投資網誌",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeVppdWFGenhsSkRWaFo4M0J5YXFLTWNiMzNZSkZ0YmhUVWRLQmF2X3hfZ25qT2o1enBTTzlVMGFadHVjZzY5eGRGQjQwcWJ1Ry1YZkI3eGVRVjBUOHFNbk9PRWNMUU40dE16STViVURxMEhCWXdFeWdHNEdINUJIMlVxUDF4SVpUZ1lJdDlHVXk?oc=5",
-      "confidence": "secondary"
-    },
-    {
-      "company": "南亞",
-      "company_id": "1303",
-      "title": "【即時新聞】Continental Resources(CLR)砸64億美元重返委內瑞拉，開發300億桶重油區塊 - CMoney投資網誌",
-      "date": "2026-12-22",
-      "published_at": "2026-12-22 16:29",
-      "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaVhhb3FoSEhyR2tBejdBbkJkLWNVSW0tRXlvRHdMaDV1YXg1a19QdGZzczR3SEROQ2QxeDBKcm44c3IyZnVtcGQ4VnRPNHpoVzRsX3gzRTc0bnNaOXhXd1JJVklLWi1nZWdoRHBjUFBFSEsxZ1ktOXRFam41SS15WTNwMktyTndKNkc4TVVPLWQ?oc=5",
       "confidence": "secondary"
     },
     {
@@ -2494,6 +2484,16 @@
       "published_at": "2026-12-17 11:58",
       "source": "CMoney",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5sWnhhZDFPUWFzaERFbDVvX1p4NVNsdjZJTklCZEkxa096Q1pCVlZsanhaUUtHNHdFTmxad3N5Mjl2WWVBd256OXZHSTcwQWZmX2ZfaU5Zc0U?oc=5",
+      "confidence": "secondary"
+    },
+    {
+      "company": "南亞",
+      "company_id": "1303",
+      "title": "富喬、南亞利多加持- 日報 - 工商時報",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 03:00",
+      "source": "工商時報",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PQW5kblR0SHJNNzJKWjh6YmpuOHkzR3c0dWYzMWVuMUNMbnpEeWtqMEtLdHVlVk9xQklFTW9zbmZRU2t2VnNmbHdMU29JMDhIcUduTFdLMDhITFhlYW1J?oc=5",
       "confidence": "secondary"
     },
     {
@@ -2707,5 +2707,5 @@
       "confidence": "secondary"
     }
   ],
-  "news_updated_at": "2026-12-22 22:39"
+  "news_updated_at": "2026-12-23 04:34"
 }
