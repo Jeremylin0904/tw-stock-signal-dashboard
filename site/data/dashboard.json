@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29 08:09",
+  "generated_at": "2026-12-29 23:23",
   "mode": "自動更新（分點手動備援）",
   "companies": [
     {
@@ -7,9 +7,9 @@
       "name": "政美應用",
       "role": "3D Metrology / RDL / Bump / CoWoS 量測",
       "market": {
-        "price": 279.0,
-        "change_pct": -2.787,
-        "as_of": "2026-12-28",
+        "price": 289.0,
+        "change_pct": 3.584,
+        "as_of": "2026-12-29",
         "history": [
           {
             "date": "2026-09-29",
@@ -498,6 +498,14 @@
             "low": 277.0,
             "close": 279.0,
             "volume": 44571
+          },
+          {
+            "date": "2026-12-29",
+            "open": 287.0,
+            "high": 290.5,
+            "low": 281.0,
+            "close": 289.0,
+            "volume": 109602
           }
         ]
       },
@@ -612,7 +620,7 @@
         "label": "合理區間",
         "tone": "blue",
         "base_fair": 298.4,
-        "base_upside_pct": 7.0,
+        "base_upside_pct": 3.3,
         "scenarios": {
           "bear": {
             "fair_value": 132.6,
@@ -650,9 +658,9 @@
       "name": "由田",
       "role": "AOI / 先進封裝缺陷檢測",
       "market": {
-        "price": 125.5,
-        "change_pct": -1.569,
-        "as_of": "2026-12-28",
+        "price": 128.0,
+        "change_pct": 1.992,
+        "as_of": "2026-12-29",
         "history": [
           {
             "date": "2026-09-29",
@@ -1149,6 +1157,14 @@
             "low": 119.0,
             "close": 125.5,
             "volume": 245006
+          },
+          {
+            "date": "2026-12-29",
+            "open": 128.0,
+            "high": 131.0,
+            "low": 127.0,
+            "close": 128.0,
+            "volume": 462958
           }
         ]
       },
@@ -1258,7 +1274,7 @@
         "label": "偏便宜",
         "tone": "good",
         "base_fair": 210.0,
-        "base_upside_pct": 67.3,
+        "base_upside_pct": 64.1,
         "scenarios": {
           "bear": {
             "fair_value": 125.0,
@@ -1296,9 +1312,9 @@
       "name": "南亞",
       "role": "AI電子材料 / CCL / 銅箔 / 玻纖布 / 環氧樹脂",
       "market": {
-        "price": 180.5,
-        "change_pct": -1.635,
-        "as_of": "2026-12-28",
+        "price": 190.0,
+        "change_pct": 5.263,
+        "as_of": "2026-12-29",
         "history": [
           {
             "date": "2026-09-29",
@@ -1795,6 +1811,14 @@
             "low": 173.0,
             "close": 180.5,
             "volume": 49048145
+          },
+          {
+            "date": "2026-12-29",
+            "open": 184.5,
+            "high": 192.0,
+            "low": 179.5,
+            "close": 190.0,
+            "volume": 64448559
           }
         ]
       },
@@ -1904,7 +1928,7 @@
         "label": "偏便宜",
         "tone": "good",
         "base_fair": 238.0,
-        "base_upside_pct": 31.9,
+        "base_upside_pct": 25.3,
         "scenarios": {
           "bear": {
             "fair_value": 156.0,
@@ -1924,16 +1948,16 @@
       "chips": {
         "source": "Signova 公開分點摘要",
         "source_url": "https://signova.tw/stock/1303",
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "window_days": null,
         "range_label": null,
         "top_buyers": [],
         "top_sellers": [],
         "long_window_days": null,
         "long_buyers": [],
-        "cr15_latest": 0.32,
-        "cr15_avg": 0.57,
-        "branches_count": 805,
+        "cr15_latest": 0.31,
+        "cr15_avg": 0.49,
+        "branches_count": 810,
         "note": "Top 3 排名來自公開頁摘要，不是完整券商帳本；同一分點不等於同一投資人。"
       }
     }
@@ -1941,393 +1965,62 @@
   "broker": {
     "branch_id": "9887",
     "branch_name": "元大經紀",
-    "source": "Signova 公開分點摘要",
+    "source": "FinMind Sponsor / SecIdAgg",
     "target": {
       "stock_id": "7853",
-      "as_of": "—",
-      "net_5d": null,
-      "short_window_days": null,
-      "net_20d": null,
-      "long_window_days": null,
-      "rank": null,
-      "share_pct": null,
-      "cr15_latest": null,
-      "cr15_avg": null,
-      "branches_count": null,
-      "pattern": "未進 Top 3",
-      "pattern_note": "公開頁僅提供 Top 3 摘要；9887 若未進 Top 3，不代表當日/區間沒有交易。",
+      "as_of": "2026-12-03",
+      "net_5d": -32.93,
+      "net_20d": -32.93,
+      "pattern": "持續出貨",
+      "pattern_note": "以 FinMind Sponsor 的 TaiwanStockTradingDailyReportSecIdAgg 直接查詢 7853 × 9887。",
       "history": [
         {
-          "date": "2026-09-17",
+          "date": "2026-11-16",
           "stock_id": "7853",
-          "close": 340.0,
-          "net": 15,
-          "volume_share_pct": 3.0,
-          "cum": 15.0
+          "close": 324.0,
+          "buy_lots": 0.05,
+          "sell_lots": 0.0,
+          "net": 0.05,
+          "cum": 0.05,
+          "buy_price": 315.0,
+          "sell_price": 0.0,
+          "volume_share_pct": null
         },
         {
-          "date": "2026-09-18",
+          "date": "2026-11-19",
           "stock_id": "7853",
-          "close": 348.0,
-          "net": 30,
-          "volume_share_pct": 3.8,
-          "cum": 45.0
+          "close": 292.5,
+          "buy_lots": 1.0,
+          "sell_lots": 36.01,
+          "net": -35.01,
+          "cum": -34.96,
+          "buy_price": 314.0,
+          "sell_price": 288.36,
+          "volume_share_pct": null
         },
         {
-          "date": "2026-09-21",
+          "date": "2026-11-20",
           "stock_id": "7853",
-          "close": 355.0,
-          "net": 42,
-          "volume_share_pct": 4.2,
-          "cum": 87.0
+          "close": 255.0,
+          "buy_lots": 2.0,
+          "sell_lots": 0.0,
+          "net": 2.0,
+          "cum": -32.96,
+          "buy_price": 246.0,
+          "sell_price": 0.0,
+          "volume_share_pct": null
         },
         {
-          "date": "2026-09-22",
+          "date": "2026-12-03",
           "stock_id": "7853",
-          "close": 360.0,
-          "net": 35,
-          "volume_share_pct": 4.1,
-          "cum": 122.0
-        },
-        {
-          "date": "2026-09-23",
-          "stock_id": "7853",
-          "close": 356.0,
-          "net": 38,
-          "volume_share_pct": 4.0,
-          "cum": 160.0
-        }
-      ],
-      "summary_history": [
-        {
-          "observed_at": "2026-12-29 08:09",
-          "source_date": null,
-          "stock_id": "7853",
-          "window_days": null,
-          "net": null,
-          "rank": null,
-          "share_pct": null,
-          "long_window_days": null,
-          "long_net": null,
-          "long_rank": null,
-          "cr15_latest": null,
-          "cr15_avg": null,
-          "branches_count": null
-        },
-        {
-          "observed_at": "2026-09-24 16:08",
-          "source_date": "2026-09-23",
-          "stock_id": "7853",
-          "window_days": 5,
-          "net": 160.0,
-          "rank": 1,
-          "share_pct": 4.04,
-          "long_window_days": 12,
-          "long_net": 156.0,
-          "long_rank": 1,
-          "cr15_latest": 0.44,
-          "cr15_avg": 0.43,
-          "branches_count": 358
-        },
-        {
-          "observed_at": "2026-09-29 05:12",
-          "source_date": "2026-09-24",
-          "stock_id": "7853",
-          "window_days": 5,
-          "net": 120.0,
-          "rank": 1,
-          "share_pct": 3.06,
-          "long_window_days": 13,
-          "long_net": 159.0,
-          "long_rank": 1,
-          "cr15_latest": 0.42,
-          "cr15_avg": 0.41,
-          "branches_count": 370
-        },
-        {
-          "observed_at": "2026-09-30 20:57",
-          "source_date": "2026-09-29",
-          "stock_id": "7853",
-          "window_days": 5,
-          "net": 54.0,
-          "rank": 3,
-          "share_pct": 1.25,
-          "long_window_days": 14,
-          "long_net": 159.0,
-          "long_rank": 1,
-          "cr15_latest": 0.34,
-          "cr15_avg": 0.41,
-          "branches_count": 547
-        },
-        {
-          "observed_at": "2026-10-01 21:50",
-          "source_date": "2026-09-30",
-          "stock_id": "7853",
-          "window_days": 5,
-          "net": null,
-          "rank": null,
-          "share_pct": null,
-          "long_window_days": 15,
-          "long_net": 139.0,
-          "long_rank": 3,
-          "cr15_latest": 0.42,
-          "cr15_avg": 0.4,
-          "branches_count": 413
-        },
-        {
-          "observed_at": "2026-10-02 21:06",
-          "source_date": "2026-10-01",
-          "stock_id": "7853",
-          "window_days": 5,
-          "net": null,
-          "rank": null,
-          "share_pct": null,
-          "long_window_days": 16,
-          "long_net": null,
-          "long_rank": null,
-          "cr15_latest": 0.41,
-          "cr15_avg": 0.41,
-          "branches_count": 495
-        },
-        {
-          "observed_at": "2026-10-03 03:55",
-          "source_date": "2026-10-02",
-          "stock_id": "7853",
-          "window_days": 5,
-          "net": null,
-          "rank": null,
-          "share_pct": null,
-          "long_window_days": 17,
-          "long_net": null,
-          "long_rank": null,
-          "cr15_latest": 0.29,
-          "cr15_avg": 0.38,
-          "branches_count": 592
-        },
-        {
-          "observed_at": "2026-10-06 21:34",
-          "source_date": "2026-10-05",
-          "stock_id": "7853",
-          "window_days": 5,
-          "net": null,
-          "rank": null,
-          "share_pct": null,
-          "long_window_days": 18,
-          "long_net": null,
-          "long_rank": null,
-          "cr15_latest": 0.36,
-          "cr15_avg": 0.37,
-          "branches_count": 583
-        },
-        {
-          "observed_at": "2026-10-07 21:50",
-          "source_date": "2026-10-06",
-          "stock_id": "7853",
-          "window_days": 5,
-          "net": -101.0,
-          "rank": 1,
-          "share_pct": 1.42,
-          "long_window_days": 19,
-          "long_net": null,
-          "long_rank": null,
-          "cr15_latest": 0.31,
-          "cr15_avg": 0.36,
-          "branches_count": 538
-        },
-        {
-          "observed_at": "2026-10-08 21:57",
-          "source_date": "2026-10-07",
-          "stock_id": "7853",
-          "window_days": 5,
-          "net": -81.0,
-          "rank": 1,
-          "share_pct": 1.19,
-          "long_window_days": 19,
-          "long_net": null,
-          "long_rank": null,
-          "cr15_latest": 0.4,
-          "cr15_avg": 0.35,
-          "branches_count": 358
-        },
-        {
-          "observed_at": "2026-10-13 00:01",
-          "source_date": "2026-10-08",
-          "stock_id": "7853",
-          "window_days": 5,
-          "net": -81.0,
-          "rank": 1,
-          "share_pct": 1.31,
-          "long_window_days": 18,
-          "long_net": null,
-          "long_rank": null,
-          "cr15_latest": 0.33,
-          "cr15_avg": 0.34,
-          "branches_count": 354
-        },
-        {
-          "observed_at": "2026-10-13 06:28",
-          "source_date": "2026-10-12",
-          "stock_id": "7853",
-          "window_days": 5,
-          "net": -81.0,
-          "rank": 2,
-          "share_pct": 1.52,
-          "long_window_days": 17,
-          "long_net": null,
-          "long_rank": null,
-          "cr15_latest": 0.37,
-          "cr15_avg": 0.35,
-          "branches_count": 459
-        },
-        {
-          "observed_at": "2026-10-14 20:18",
-          "source_date": "2026-10-13",
-          "stock_id": "7853",
-          "window_days": 5,
-          "net": -81.0,
-          "rank": 2,
-          "share_pct": 1.77,
-          "long_window_days": 17,
-          "long_net": null,
-          "long_rank": null,
-          "cr15_latest": 0.33,
-          "cr15_avg": 0.35,
-          "branches_count": 511
-        },
-        {
-          "observed_at": "2026-10-15 20:01",
-          "source_date": "2026-10-14",
-          "stock_id": "7853",
-          "window_days": 5,
-          "net": null,
-          "rank": null,
-          "share_pct": null,
-          "long_window_days": 16,
-          "long_net": null,
-          "long_rank": null,
-          "cr15_latest": 0.47,
-          "cr15_avg": 0.38,
-          "branches_count": 482
-        },
-        {
-          "observed_at": "2026-10-16 19:51",
-          "source_date": "2026-10-15",
-          "stock_id": "7853",
-          "window_days": 5,
-          "net": null,
-          "rank": null,
-          "share_pct": null,
-          "long_window_days": 15,
-          "long_net": null,
-          "long_rank": null,
-          "cr15_latest": 0.39,
-          "cr15_avg": 0.38,
-          "branches_count": 439
-        },
-        {
-          "observed_at": "2026-10-19 21:52",
-          "source_date": "2026-10-16",
-          "stock_id": "7853",
-          "window_days": 5,
-          "net": null,
-          "rank": null,
-          "share_pct": null,
-          "long_window_days": 14,
-          "long_net": null,
-          "long_rank": null,
-          "cr15_latest": 0.52,
-          "cr15_avg": 0.42,
-          "branches_count": 301
-        },
-        {
-          "observed_at": "2026-10-20 20:03",
-          "source_date": "2026-10-19",
-          "stock_id": "7853",
-          "window_days": 5,
-          "net": null,
-          "rank": null,
-          "share_pct": null,
-          "long_window_days": 13,
-          "long_net": null,
-          "long_rank": null,
-          "cr15_latest": 0.51,
-          "cr15_avg": 0.45,
-          "branches_count": 390
-        },
-        {
-          "observed_at": "2026-11-25 07:51",
-          "source_date": "2026-11-24",
-          "stock_id": "7853",
-          "window_days": null,
-          "net": null,
-          "rank": null,
-          "share_pct": null,
-          "long_window_days": null,
-          "long_net": null,
-          "long_rank": null,
-          "cr15_latest": 0.52,
-          "cr15_avg": 0.55,
-          "branches_count": 320
-        },
-        {
-          "observed_at": "2026-11-26 07:34",
-          "source_date": "2026-11-25",
-          "stock_id": "7853",
-          "window_days": null,
-          "net": null,
-          "rank": null,
-          "share_pct": null,
-          "long_window_days": null,
-          "long_net": null,
-          "long_rank": null,
-          "cr15_latest": 0.59,
-          "cr15_avg": 0.55,
-          "branches_count": 256
-        },
-        {
-          "observed_at": "2026-11-27 07:46",
-          "source_date": "2026-11-26",
-          "stock_id": "7853",
-          "window_days": null,
-          "net": null,
-          "rank": null,
-          "share_pct": null,
-          "long_window_days": null,
-          "long_net": null,
-          "long_rank": null,
-          "cr15_latest": 0.7,
-          "cr15_avg": 0.58,
-          "branches_count": 162
-        },
-        {
-          "observed_at": "2026-11-28 07:23",
-          "source_date": "2026-11-27",
-          "stock_id": "7853",
-          "window_days": null,
-          "net": null,
-          "rank": null,
-          "share_pct": null,
-          "long_window_days": null,
-          "long_net": null,
-          "long_rank": null,
-          "cr15_latest": 0.77,
-          "cr15_avg": 0.63,
-          "branches_count": 141
-        },
-        {
-          "observed_at": "2026-12-01 13:43",
-          "source_date": "2026-11-30",
-          "stock_id": "7853",
-          "window_days": null,
-          "net": null,
-          "rank": null,
-          "share_pct": null,
-          "long_window_days": null,
-          "long_net": null,
-          "long_rank": null,
-          "cr15_latest": 0.83,
-          "cr15_avg": 0.68,
-          "branches_count": 150
+          "close": 325.5,
+          "buy_lots": 0.03,
+          "sell_lots": 0.0,
+          "net": 0.03,
+          "cum": -32.93,
+          "buy_price": 326.5,
+          "sell_price": 0.0,
+          "volume_share_pct": null
         }
       ]
     },
@@ -2371,8 +2064,8 @@
         "estimated_value_m": null,
         "pattern": "未進 Top 3",
         "rank": null,
-        "cr15_latest": 0.32,
-        "source_date": "2026-12-28"
+        "cr15_latest": 0.31,
+        "source_date": "2026-12-29"
       },
       {
         "id": "4573",
@@ -2403,37 +2096,27 @@
         "source_date": null
       }
     ],
-    "data_note": "來源為 Signova 公開個股頁的分點籌碼摘要；其排名只統計公開頁呈現的 Top 3/上榜資訊，不是完整券商帳本。CR15 的母體與 Top 分點排名不同。同一分點也不代表單一投資人。"
+    "data_note": "分點是券商經紀部客戶交易彙總，不等於單一投資人。分點資料通常於交易日晚間更新。"
   },
   "news": [
     {
       "company": "南亞",
       "company_id": "1303",
-      "title": "台光電、欣興股價漲停！南亞、華通…PCB概念股可以買？法人狂推這6檔，最新目標價曝光，它獲「強力買進」 - 今周刊",
+      "title": "南亞（1303）250、300元回升期待－熱門話題｜股市爆料同學會 - CMoney",
       "date": "2026-12-29",
-      "published_at": "2026-12-29 11:47",
-      "source": "今周刊",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY3Z3TGFjVU5pY2hHODVZQ0hzY0ZucU9oeW9uel9xOUZvc2FkZUdDSUhFTlRDZkhJVlhUc1k5dzVQRVZqQVQ5UXlURExfU1FYMmRkYmVIaFlqWXdtb2FDRDRpWE40SlAxZ2hFUEtFOEozM3FPOEF4clFXNzEzd1U4VA?oc=5",
-      "confidence": "secondary"
-    },
-    {
-      "company": "南亞",
-      "company_id": "1303",
-      "title": "1303 南亞 - 南亞CCL月產能增30萬張，兩大ASIC客戶Q1可望放量- 股市爆料同學會 - CMoney",
-      "date": "2026-12-29",
-      "published_at": "2026-12-29 11:42",
+      "published_at": "2026-12-29 08:57",
       "source": "CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5mRkxWRkJncjFXaTBkZzlfc25GMllUSlQ0ck1iTER1R3FYOGc5YkhjemJfRmEta0NaVzZxSWdCRDVNSjBMbTNobUVMQ3M4YlZwTUVYY2JTMmE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5TY21RdlJJb0FqeTBSSGhzZGxlNGZRcjM3TmlaTlpzazFiNllfanBSZVdjUjZjNWdfUktGZjZvOHhJcWxpMFBQRU9HYUZkZXRnQ25WSHhnLWljbkhUY0JtRzFsYW5WUmJuanZ2OEF3UHRQTi10Y2pJSnlR?oc=5",
       "confidence": "secondary"
     },
     {
       "company": "南亞",
       "company_id": "1303",
-      "title": "南亞CCL月產能增30萬張，兩大ASIC客戶Q1可望放量 - 頭條新聞 - 新聞 - MoneyDJ理財網",
+      "title": "【即時新聞】南亞受惠買盤湧入成交值放大，台股勁揚904點收復月線！ - CMoney投資網誌",
       "date": "2026-12-29",
-      "published_at": "2026-12-29 11:36",
-      "source": "MoneyDJ理財網",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBhWlpwWU1pQTlUYjVTWEt5UTVSMUhzanVDeDd6MXVGeWxER1RxY2FpcTFFWDVybHJtN1pNTWdkclBfY2ctbDN0d2dqc2xaRlhKWFRnUlVmVk9penNWclZnSFhHeUNVbXhiYTFGVzlkNmpnU3M4TXhpY3lQMkVBZw?oc=5",
+      "published_at": "2026-12-29 17:42",
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVElpdkh6emFnNFB4Y2tXREJKVG82YktmSlhfTzUzdDYxaFZyMi1IcFdJYUMzb21tRHhYb0xZakFyVWhydkZETUpaLUtQLUxnYWtIalRZRkNfNllqZzN4TmxENWljQmJKTmJCSmNlZzU4dDZjZlVJaDl1RnY2MHdZVlVnT0pYMHdldE1wcWdRMjY?oc=5",
       "confidence": "secondary"
     },
     {
@@ -2449,51 +2132,21 @@
     {
       "company": "南亞",
       "company_id": "1303",
-      "title": "1303 南亞 - 《南亞》12/28 誰在大買？【臺銀證券】買超3,996 張居冠 - 股市爆料同學會 - CMoney",
+      "title": "吃下報價上漲利多！南亞迎AI材料升級商機獲喊210元目標價「這檔面板」獲自營商買進逾2千張居冠 - FTNN 新聞網",
       "date": "2026-12-29",
-      "published_at": "2026-12-29 05:15",
-      "source": "CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHNkpWMjJpYUtHLTk1ZnBudWJDcFEtejRiRkVMbXJjdDIzYWpNaHhoX0tCOWtTQnJDNnRvekdjU3FnT08tTjJkODNzMlUzZG16NVBhWThKS3M?oc=5",
+      "published_at": "2026-12-29 22:35",
+      "source": "FTNN 新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5LZEFKSFhNSHBiT3pJTU1DVGFkNVNQOF8yMGZzbWhFZU9DdEhiNXotY3k3RmZtd0ZaY09IV2gwU2JfZEVINTJVU09Tcw?oc=5",
       "confidence": "secondary"
     },
     {
       "company": "南亞",
       "company_id": "1303",
-      "title": "焦點股》南亞：晶片管制衝擊 法人仍看好 - 自由財經",
-      "date": "2026-12-28",
-      "published_at": "2026-12-28 10:11",
-      "source": "自由財經",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wZGg1NEFEdUpDRUt6MXppTFpSS1RnVlpiUjFqbGpsS205V2szSmNqQk1maDNMb3Q0cUx5cnFweWdSMFZZX2dVbldWZVlKdlNROE9NdWpkdjc3eEN1UEhV0gFkQVVfeXFMTnNLTlVhUlVUejY1ckFFbHJqWFFZNEhjRk9VQ2syUkJ2SEJDUUoxTmR5eVNKYmNUTzdIekVtMEctNWxlSFo1YWM0LWV2UEVBMGN6QnNwR1VkYl81U3czSElqV1NnQQ?oc=5",
-      "confidence": "secondary"
-    },
-    {
-      "company": "南亞",
-      "company_id": "1303",
-      "title": "南亞股價重挫兇手直指0056 法人看指數調節賣壓近尾聲 - 自由財經",
-      "date": "2026-12-27",
-      "published_at": "2026-12-27 13:37",
-      "source": "自由財經",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxcWh2RmtORVpKQkdfX0hyZ2drZlhWSWliMjlxVjM5SXVCR2NKTGhaSFdnajhaOTBiQ1o2ekNUZUt5OFdjS1hRMl8zTnpKQ3NvUVcyVVU3WG9YaGVwRy000gFkQVVfeXFMTXQya19IOVRIRGNndzhGS0pmd1hQc09Db0hJakpUdkU1ckNlVnJTT1QyVDBaNFBJQUlXZ3AyMXkzdVVWanJyb0dlRTFRWVA5UFNxY3J1YjJaX3VvR0dJRVlrOTYzTg?oc=5",
-      "confidence": "secondary"
-    },
-    {
-      "company": "南亞",
-      "company_id": "1303",
-      "title": "大家愛買的南亞 平安夜收紅後市曝 - 三立新聞",
-      "date": "2026-12-26",
-      "published_at": "2026-12-26 20:06",
-      "source": "三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5TeG1NcVNsdlMzQXVSR2J5NFI1RUk5VmQ4RkFYWEhENkV2WFM2VzdlMWlISXg0MnE0d0NUTkI5dW84NXcySDhJZllPOA?oc=5",
-      "confidence": "secondary"
-    },
-    {
-      "company": "南亞",
-      "company_id": "1303",
-      "title": "手握台化108萬張、南亞87萬張！領股息比看病還賺？長庚一年現金股利進帳53億 - Yahoo股市",
-      "date": "2026-12-26",
-      "published_at": "2026-12-26 17:50",
-      "source": "Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMiugNBVV95cUxObE4zZzVhNmZRYjN2anFORXdCWnl5Y2xNTXROSFZCZ0YtWUZDcEl5bkN5NmVjNzVOOWc1ZmpnTVJERUQxNnhkOE4tVzRjeXoxSnRYYVVSM1V3MXVXbXA1dkFiV1lmaXd3N0lOenIwTzJZNk9VTFpYMW9Xb1ZIc2FRVFpJSDZPLThWU3k0TmQ3SVBuQVpjc01ybWpRMm0zdHJsbEJhNDU3eDBBcmY3UmItZlVESDJ3VzZReGlnaDV5bTRtb1JyeS1keF9ZUGNwYmpiR29YMm9kREVJM2VPMjBFZXVTT1dybXJJeHFHRHVfVlJqYXJ2bU5iRGNuMVVYc3FZRC1hVHZvb014a1FrMENZMmRscmEzTUZONFdOWWhjT1BjNDdyWXJGODFCYWk1aF9YZnZmSWZiWXFkdF9tMDlXMmc1ZkhGZE9CQ1RzVkNqTHowbGNOSUJLUVV3Z3ZJX3BWOWhkMy16SU1xSFdER0pTZDQ3Y2FEUWxfOWp6UFNVY3R5bVpmYkZ6LUFDdU1RQnpvYmp1cGJzT0d3U0wwSmZrNDVhQmVGXzVadE9JUFJQSllkMjNWZ1hFQ0tR?oc=5",
+      "title": "台光電、欣興股價漲停！南亞、華通…PCB概念股可以買？法人狂推這6檔，最新目標價曝光，它獲「強力買進」 - 今周刊",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 11:56",
+      "source": "今周刊",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY3Z3TGFjVU5pY2hHODVZQ0hzY0ZucU9oeW9uel9xOUZvc2FkZUdDSUhFTlRDZkhJVlhUc1k5dzVQRVZqQVQ5UXlURExfU1FYMmRkYmVIaFlqWXdtb2FDRDRpWE40SlAxZ2hFUEtFOEozM3FPOEF4clFXNzEzd1U4VA?oc=5",
       "confidence": "secondary"
     },
     {
@@ -2507,16 +2160,6 @@
       "confidence": "secondary"
     },
     {
-      "company": "南亞",
-      "company_id": "1303",
-      "title": "南亞從350元一度腰斬！超馬芭樂點名2027年「5檔跨年股」 傳產龍頭強勢入列原因曝 - Yahoo股市",
-      "date": "2026-12-25",
-      "published_at": "2026-12-25 15:02",
-      "source": "Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxQM0xPeHZ0cXNoMjgyYnR0UmRqTnhBOWNfM1dGQzJsU090WGdjMnh4cDg0THpyQktBem1iM1hfUnh5ZjNQSzBRUEVsOFhoblNSVGhXOVhqV1lXNnJRRXNiMlJ6bnBrTThDSHpGS2JRa0d0Q1phUVZLTUFyakpveE04MHdTOXZkVXFHV3Y2Wms2NnRnY1NQLUpLMkJPMENQazJKOER2SndEb0dveWdXcVdNd2pMbFQ1cXZwOWFzOTZIWE9TbkF6bTNJMWZXbXYxNGxCc2tESk80TFJIVm9vajFpMmRxNzROeGxMM2VvMWowWWNGeFBSSkg3VHlZRjNfOFJLWVRreGdGMmYxN3ppeE5qRThvdGxDVXMtWHFXY3JFN0s1LVQ5VF9PZU5ud3ZaeW5td0N6ejVfWDc1ZWZCWHRJd3dNSHM0ZW1NeUd0VTRuRk5yMjg0UVZMNkltVlY0MW1YNGtVYWFpcS1MZ1o2aTJOdGNzajRXSFRoVWZfZFpycTltV1ZDM1hsMmp4NF9ZeGVxWEF4eE9OREM4dXNZbnBGaDVZNVhLRkoxc1VPWkF0aVBwdjI2cmtKWURVbEw4TjJBamhGUEhmNA?oc=5",
-      "confidence": "secondary"
-    },
-    {
       "company": "由田",
       "company_id": "3455",
       "title": "由田(3455) 個股概覽 | 個股 - 股市 - CMoney",
@@ -2527,33 +2170,43 @@
       "confidence": "secondary"
     },
     {
-      "company": "由田",
-      "company_id": "3455",
-      "title": "營收：由田(3455)11月營收2億1198萬元，月增率39.93%，年增率60.11% - 富聯網",
+      "company": "政美應用",
+      "company_id": "7853",
+      "title": "7853 政美應用- 不知道你在跌什麼？！ - 股市爆料同學會 - CMoney",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 17:42",
+      "source": "CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRRlEyWjJ4X092UHA5VFdVTnFXQXExUEp3OVNnYUFZY0YtN1RtbjZfRHZCeDJFSlp1Z0FfX3JOcG96a3R6TjRBY3dEZ2F1NF9HN283TzQ5d3A?oc=5",
+      "confidence": "secondary"
+    },
+    {
+      "company": "政美應用",
+      "company_id": "7853",
+      "title": "7853 政美應用- 政美營收公佈囉，開始了！ - 股市爆料同學會 - CMoney",
       "date": "2026-12-10",
       "published_at": "2026-12-10 16:00",
-      "source": "富聯網",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMEI0aWJHMlJITVJuVE1TUlh2eEJmYlJ4d0kyLTNsUnZCdTFRaHFfTDl4RmgwdER4cWtPWHdoay1raGJjelJZUXBtOEhrWXdMS0Vpc0laX2gxOFZnT2JXeWhzWHZKaW52S2tjQ1VnNlQ4RW1PSEJ1WTF2TW92QnR0d251OGc2clYx?oc=5",
-      "confidence": "secondary"
-    },
-    {
-      "company": "由田",
-      "company_id": "3455",
-      "title": "由田短線跌深出現反彈- 日報 - 工商時報",
-      "date": "2026-12-04",
-      "published_at": "2026-12-04 16:00",
-      "source": "工商時報",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13cUNSRWNVM2lDTUhEcERQa3RadHVDbmlJODdvMDhIaVJndHllQlduZ3FqU1QyZ3dPMUlIVTNEY1RUbmN6SU1wVnltbmxXWk0xSDhpSktiNmU2UW9yb2dN?oc=5",
-      "confidence": "secondary"
-    },
-    {
-      "company": "由田",
-      "company_id": "3455",
-      "title": "【11:30 即時新聞】由田(3455)亮燈漲停，半導體設備族群反彈續燒 - CMoney",
-      "date": "2026-12-02",
-      "published_at": "2026-12-02 16:00",
       "source": "CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1sckNFWDNCT0thcF9HUjN2OFliaXdLRlVQSkc5UW5TMVhJRXlLRlJRdkNCcmRIOGh1akNkYVk5SXRUTUNkVGsydmtybEx6NU5UM3JGb0h1dkI?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE52LVBUQlJweDRROVZGUW5lRFplbDhZRUlfbzExQVhQUGFQNG1sU0MySUpjaXAyRjB1STZxSkpXNEZFTXpRUl9raHZ5VV9wby1wM2NybG9Sb2Q?oc=5",
+      "confidence": "secondary"
+    },
+    {
+      "company": "政美應用",
+      "company_id": "7853",
+      "title": "7853 政美應用- 政美10月才蹲下去，11月又跳起來了！Q4還剩最後一集！🔥 - 股市爆料同學會 - CMoney",
+      "date": "2026-12-10",
+      "published_at": "2026-12-10 16:00",
+      "source": "CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5MM0c3eXBTOTJXdWRpSms1Y1BpUUQ2YmRueHVvNVpCVUUyTHhYU25vZm5xa3NPZGZHYzBxT0cxcXluM2tGb0c2eWJ2UXZNa1NhU2JHdWQ0LTE?oc=5",
+      "confidence": "secondary"
+    },
+    {
+      "company": "政美應用",
+      "company_id": "7853",
+      "title": "興櫃：政美應用(7853)11月24日送件申請股票上市 - 富聯網",
+      "date": "2026-11-25",
+      "published_at": "2026-11-25 16:00",
+      "source": "富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOS0IzMDFWLXg5X1ctd2NtVzBjd0hFSEpCNndZQ3BJRGtiZDRiQXlBZ3NWV3B3QU9yM0plS0J4QWxnZk5fRmxWMHozV0VvNWZTNDBBSDNUSTdrY2JEZG5LRFM0YnpmOFNmbmIxOE9jTjQyOWlGZ29VN0taZmxpMGNnWHZGQUJmQUtn?oc=5",
       "confidence": "secondary"
     },
     {
@@ -2564,26 +2217,6 @@
       "published_at": "2026-11-24 16:00",
       "source": "TradingView",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1TOU1la0tmYW5mYVljYUZicEJHZ0tPOF9GT3R1cTQyT2tPaHIzNVVNcjRhRTdDR0tlREpWUEtkVlBwVHFRaW9GQ21USTRJQWFBZW9HVUU4U3JuTWFBVHMwa0J6dzk?oc=5",
-      "confidence": "secondary"
-    },
-    {
-      "company": "由田",
-      "company_id": "3455",
-      "title": "由田（3455）深度分析：半導體檢測轉型，報表何時跟上？ - vocus.cc",
-      "date": "2026-11-04",
-      "published_at": "2026-11-04 16:00",
-      "source": "vocus.cc",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxVjlXdXVObVhtaFNWX1RTdHB1ZkthLWNTNEVfZE5UQVpya0JXUGlwem1kUHpBN2lCeHJGS1ppYndYa2ZFdDd5T0FfLWxubWQwMDhmZG5BWEtBdGNLanfSAWNBVV95cUxNNVpIREhMNVVaS1JGM1BPbHJSWlB4bTFyVVFvb040LXdIUURROFZoT0ZRTXRTOVMyMW1CdFVOOS1MRHRvY01IbmctWEl0Ukx2bzFiNUdyMlpvVWhfenhLOWdFM3M?oc=5",
-      "confidence": "secondary"
-    },
-    {
-      "company": "由田",
-      "company_id": "3455",
-      "title": "【13:11 即時新聞】由田(3455)盤中走強，AI AOI設備題材成焦點 - CMoney投資網誌",
-      "date": "2026-10-01",
-      "published_at": "2026-10-01 15:00",
-      "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQVEtaHB1SWx2MUJWdnF4WnB6QkJ6cS1TN1BwUWxUWlNVZDF6WGdpOHBsb0hwdDNUT2dzOGFFcjRlZVJPREd5VlRRRnFXSjlIUVdXUXNJb1QtZTZDZmJvYnpETjhRbWtQYXFhOU5LRThjcnE4MXdSM1NxeFJaRmdlMTF6T2I4bUE1aE5ON0xn?oc=5",
       "confidence": "secondary"
     },
     {
@@ -2605,7 +2238,17 @@
       "source": "MoneyDJ理財網",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOREhEV3E2cFNSRVJ6eWdLMGdGaExzbHFrbmZxa0cxaEo2ZHl5VEJhZng2Q1lqbjhKblBRX0Vwa0V3V1pOOW5JWGNydkdSSFk5YVNHY0xYbzllVEx5a29GRjZuNU1DbHZFVDhGTzcxUnhrUWV6aEJ3UXdjc2NzV3JFYkU4bTV0ZkFVUy1maXVzLVctZw?oc=5",
       "confidence": "secondary"
+    },
+    {
+      "company": "政美應用",
+      "company_id": "7853",
+      "title": "2026/06/11 政美應用 (7853.TWO) 股東會：先進封裝設備打入一線大廠，軟硬整合平台引爆長線動能｜價值成長方程式 - 方格子 - vocus.cc",
+      "date": "2026-07-09",
+      "published_at": "2026-07-09 15:00",
+      "source": "vocus.cc",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ORlRwSGZhTnQySUtPSmwtVFdaaTZfSnJIYkdlc2ZrZ3A3WWJsSF9zVU9xZGdoY1FOYWpLa240cV9nSzloYzhFY0J1VERRMzUyQm12WXRSZmlYSzJKS1HSAWNBVV95cUxNTWhnQjBHTGhoS2JUT2I4alJyV3pxcDZ5ZDgwWjl3aGRRY041VHZoekpxMHJEdDU0VXVjRmNuOVRtMHFTOHlKLWpDblEwaVp5LVZNakJuNV9nNW82UmtyZVBneG8?oc=5",
+      "confidence": "secondary"
     }
   ],
-  "news_updated_at": "2026-12-29 15:11"
+  "news_updated_at": "2026-12-29 23:23"
 }
